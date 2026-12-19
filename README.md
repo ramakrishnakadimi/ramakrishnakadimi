@@ -1,24 +1,39 @@
 <img width="100%" src="./portfolio/signature.svg" alt="Baby Ramakrishna Kadimi • IT Programmer in FinTech Quality Assurance • Kuwait">
 
-I test what happens when a payment times out and a customer tries again.
+<p align="center">I work in FinTech QA in Kuwait. I follow payments and voucher purchases from the first API request to the final balance, stock count and merchant report.</p>
+
+<p align="center"><a href="https://www.linkedin.com/in/brkrishna1215/"><img width="24" height="24" src="./portfolio/marks/linkedin.svg" title="LinkedIn" alt="LinkedIn" align="middle"> <strong>LinkedIn</strong></a> · <a href="#experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#skills">Skills</a></p>
+
+<h2>Experience</h2>
+
+<table>
+<tr>
+<td align="center" width="27%"><a href="https://www.klick-pay.com/"><img src="./portfolio/marks/klickpay.svg" alt="KlickPay" width="138"></a></td>
+<td width="73%"><strong>KlickPay · IT Programmer – QA</strong><br><em>Dec 2025 – Present · Kuwait</em><br>I test Apple Pay and payment APIs, reconcile transactions and investigate discrepancies in merchant reports.</td>
+</tr>
+<tr>
+<td align="center" width="27%"><a href="https://maakcards.com/"><img src="./portfolio/marks/maak.svg" alt="MAAK" width="138"></a></td>
+<td width="73%"><strong>MAAK · IT Programmer – QA</strong><br><em>Dec 2025 – Present · Kuwait</em><br>I test three versions of the voucher API and check how failed or repeated purchases affect wallet balances and stock.</td>
+</tr>
+<tr>
+<td align="center" width="27%"><a href="https://www.olakrutrim.com/"><img src="./portfolio/marks/krutrim.svg" alt="Krutrim (Ola)" width="138"></a></td>
+<td width="73%"><strong>Krutrim (Ola) · Data Analyst Intern</strong><br><em>Mar – Jul 2025 · 4 months</em></td>
+</tr>
+</table>
 
 <details>
-<summary><strong>QA case study</strong> · Two requests, one voucher</summary>
+<summary><strong>Payment retries</strong> · Can you spot the error?</summary>
 
-A customer buys a **5.000 KWD** voucher. The first request succeeds, but the response times out. The customer retries with the same reference, <code>DEMO-07</code>.
+<p>A customer buys one <strong>5 KWD</strong> voucher. The confirmation times out, so they retry with the same reference. Their balance drops from 20 to 15 KWD. They receive one voucher. Stock drops from 8 to 6.</p>
 
-| Check | Before purchase | After both requests |
-|:--|--:|--:|
-| Wallet balance | 20.000 KWD | 15.000 KWD |
-| Available vouchers | 8 | 7 |
-| Posted purchases for this reference | 0 | 1 |
-| Unique vouchers issued | 0 | 1 |
-
-A correct wallet balance can still hide a stock error. I check each record independently. The [five Python tests](./examples/test_retry.py) use synthetic ledger entries to demonstrate how to catch double charges, extra stock deductions and missing vouchers.
-
+<details>
+<summary>Reveal the finding and Python tests</summary>
+<p><strong>Stock should be 7.</strong> The customer paid once, but inventory fell twice. I would compare both requests against the same transaction reference and check the stock movements alongside the wallet and voucher records.</p>
+<p><a href="./examples/test_retry.py">View five Python tests</a> that check sample records for duplicate purchases, incorrect debits, extra stock deductions and missing vouchers. This example uses fictional data.</p>
+</details>
 </details>
 
-<h3>Selected projects</h3>
+<h2>Projects</h2>
 
 <p align="center">
 <a href="https://ramakrishnakadimi.github.io/CampusCab/"><img width="32%" src="./portfolio/cab.svg" alt="Open CampusCab ride simulator in C# and Blazor"></a>
@@ -35,10 +50,20 @@ A correct wallet balance can still hide a stock error. I check each record indep
 
 </details>
 
-<h3>Experience · Dec 2025 – Present</h3>
+<h2>Skills</h2>
 
-<table>
-<tr><td width="50%" valign="top"><strong>Klickpay · Payments</strong><br>I test Apple Pay and payment APIs, then reconcile transactions against merchant reports.</td><td width="50%" valign="top"><strong>MAAK · Digital vouchers</strong><br>I test three API versions and trace how failed or repeated purchases affect wallets and stock.</td></tr>
-</table>
+<p align="center"><strong>API testing, data &amp; computer vision</strong></p>
+<p align="center"><img width="40" height="40" src="./portfolio/marks/postman.svg" title="Postman" alt="Postman" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/mysql.svg" title="MySQL" alt="MySQL" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/excel.svg" title="Microsoft Excel" alt="Microsoft Excel" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/tableau.svg" title="Tableau" alt="Tableau" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/opencv.svg" title="OpenCV" alt="OpenCV" align="middle"></p>
 
-<p><a href="https://www.linkedin.com/in/brkrishna1215/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp; Postman, SQL &amp; Git &nbsp; · &nbsp; Learning Selenium &amp; pytest &nbsp; · &nbsp; Lovely Professional University</p>
+<p align="center"><strong>Programming</strong></p>
+<p align="center"><img width="40" height="40" src="./portfolio/marks/python.svg" title="Python" alt="Python" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/cs.svg" title="C#" alt="C#" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/java.svg" title="Java" alt="Java" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/c.svg" title="C" alt="C" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/cpp.svg" title="C++" alt="C++" align="middle"></p>
+
+
+<p align="center"><strong>Web &amp; development tools</strong></p>
+<p align="center"><img width="40" height="40" src="./portfolio/marks/html.svg" title="HTML5" alt="HTML5" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/css.svg" title="CSS3" alt="CSS3" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/js.svg" title="JavaScript" alt="JavaScript" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/git.svg" title="Git" alt="Git" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/github.svg" title="GitHub" alt="GitHub" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/vscode.svg" title="Visual Studio Code" alt="Visual Studio Code" align="middle"></p>
+
+<p align="center"><strong>Currently learning</strong></p>
+<p align="center"><img width="40" height="40" src="./portfolio/marks/selenium.svg" title="Selenium" alt="Selenium" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/pytest.svg" title="pytest" alt="pytest" align="middle"> &nbsp; <img width="40" height="40" src="./portfolio/marks/githubactions.svg" title="GitHub Actions" alt="GitHub Actions" align="middle"></p>
+
+<hr>
+<p align="center"><strong>Lovely Professional University</strong> &nbsp; · &nbsp; India</p>

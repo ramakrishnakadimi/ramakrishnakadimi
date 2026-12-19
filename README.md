@@ -38,7 +38,7 @@
 <p align="center">
 <a href="https://ramakrishnakadimi.github.io/CampusCab/"><img width="32%" src="./portfolio/cab.svg" alt="Open CampusCab ride simulator in C# and Blazor"></a>
 <a href="https://github.com/ramakrishnakadimi/IPL-Analytics-Dashboard/blob/main/IPL-2023.png"><img width="32%" src="./portfolio/ipl.svg" alt="View the IPL 2023 Excel dashboard"></a>
-<a href="https://github.com/ramakrishnakadimi/Ai-Trainer"><img width="32%" src="./portfolio/trainer.svg" alt="Explore AI Fitness Trainer in Python and MediaPipe"></a>
+<a href="https://ramakrishnakadimi.github.io/Ai-Trainer/"><img width="32%" src="./portfolio/trainer.svg" alt="Open the AI Fitness Trainer interactive demo"></a>
 </p>
 
 <details>
@@ -46,7 +46,7 @@
 
 - <a href="https://github.com/ramakrishnakadimi/CampusCab"><strong>CampusCab</strong></a> — Compare fares, map routes and schedule rides in a browser-based simulator.
 - <a href="https://github.com/ramakrishnakadimi/IPL-Analytics-Dashboard"><strong>IPL 2023</strong></a> — Compare 209 players across 74 matches. <a href="https://github.com/ramakrishnakadimi/IPL-Analytics-Dashboard/raw/refs/heads/main/IPL-2023.xlsx">Download the Excel workbook</a>.
-- <a href="https://github.com/ramakrishnakadimi/Ai-Trainer"><strong>AI Fitness Trainer</strong></a> — Count exercise repetitions from body landmarks in video using OpenCV and MediaPipe.
+- <a href="https://github.com/ramakrishnakadimi/Ai-Trainer"><strong>AI Fitness Trainer</strong></a> — Count reps and track joint angles with sample videos or your camera. <a href="https://ramakrishnakadimi.github.io/Ai-Trainer/">Try the demo</a>.
 
 </details>
 

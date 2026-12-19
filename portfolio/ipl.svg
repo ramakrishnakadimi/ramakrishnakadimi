@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 366 270" width="366" height="270">
+<defs><radialGradient id="bg" cx="78%" cy="25%" r="83%"><stop stop-color="#154747"/><stop offset="1" stop-color="#0c1b2c"/></radialGradient></defs>
+<rect width="100%" height="100%" rx="14" fill="url(#bg)"/><svg width="366" height="134"><path d="M0 130v-14" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M21 130v-51" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 130v-88" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63 130v-43" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 130v-80" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105 130v-35" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126 130v-72" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147 130v-27" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M168 130v-64" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M189 130v-19" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210 130v-56" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M231 130v-93" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M252 130v-48" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M273 130v-85" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M294 130v-40" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315 130v-77" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M336 130v-32" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M357 130v-69" stroke="#86ddc9" stroke-width="10" opacity="0.19" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="186" cy="69" r="53" fill="#184d51"/><g transform="rotate(-32 186 69)"><path d="M186 16a53 53 0 1 0 .1 0" stroke="#86ddc9" stroke-width="2.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M135 61q51 15 102 0" stroke="#86ddc9" fill="none" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M135 65q51 15 102 0" stroke="#86ddc9" fill="none" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M135 69q51 15 102 0" stroke="#86ddc9" fill="none" stroke-width="2" stroke-dasharray="0"/>
+<path d="M135 73q51 15 102 0" stroke="#86ddc9" fill="none" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M135 77q51 15 102 0" stroke="#86ddc9" fill="none" stroke-width="2" stroke-dasharray="5 3"/></g></svg><path d="M22 134H344" stroke="#86ddc9" stroke-width="1" opacity="0.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><style>.small{display:none}@media(max-width:190px){.small{display:inline}.large{display:none}}</style><g class="large"><text x="22" y="177" font-family="Georgia, Times New Roman, serif" font-size="33" letter-spacing="0" fill="#f7f5ee">IPL 2023</text><text x="23" y="210" font-family="Arial, sans-serif" font-size="21" letter-spacing="0" fill="#d0dce8">Excel  /  Python</text><text x="23" y="249" font-family="Arial, sans-serif" font-size="16" letter-spacing="1.6" fill="#86ddc9">VIEW DASHBOARD</text><path d="M321 250l15 -15m-14 0h14v14" stroke="#86ddc9" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g><g class="small"><text x="22" y="191" font-family="Georgia, Times New Roman, serif" font-size="49" letter-spacing="0" fill="#f7f5ee">IPL</text><text x="22" y="245" font-family="Georgia, Times New Roman, serif" font-size="49" letter-spacing="0" fill="#f7f5ee">2023</text></g></svg>
